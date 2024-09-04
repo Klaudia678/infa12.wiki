@@ -1,4 +1,4 @@
-#Project Documentation
+# Project Documentation
 Welcome to the project documentation: Morphometric and Topological Analysis of Renal Vascular Tree. This project utilizes micro-CT scan data of corrosion casts to analyze the morphometry and topology of the renal vascular tree segments.
 
 ## 1. Functional Requirements
