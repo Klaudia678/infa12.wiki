@@ -43,49 +43,56 @@ The project focuses on the analysis of parameters such as:
 ## 3. Algorithm Description
 The data processing algorithm consists of the following steps:
 
-1. Data Loading
+1. **Data Loading**
+
 The data in pickle format is loaded into the Python environment for further processing.
 
 - Libraries: _pickle, pandas_
 - Code: _data_loader.py_
 
-2. Data Preprocessing
+2.** Data Preprocessing**
+
 The data is preprocessed to prepare it for analysis. This includes normalization, standardization, handling missing values, and outlier detection. Preprocessing ensures the data is in the right format and scale for subsequent analysis.
 
 - Libraries: _pandas, scikit-learn_
 - Code: _data_preprocessing.py_
 
-3. Clustering Analysis
+3. **Clustering Analysis**
+
 Clustering algorithms such as KMeans, Gaussian Mixture Models (GMM), and Hierarchical Clustering are used to group tree segments based on their morphometric and topological features. This helps in identifying patterns and grouping similar structures.
 
 - Library: _scikit-learn_
 - Code: _clustering.py_
 
-4. Dimensionality Reduction
+4. **Dimensionality Reduction**
+
 Principal Component Analysis (PCA) is applied to reduce the number of dimensions in the dataset, allowing for easier visualization and interpretation of results. PCA helps in identifying the most important variables that explain the variance in the data.
 
 - Library: _scikit-learn_
 - Code: _pca_analysis.py_
 
-5. Statistical Analysis
+5. **Statistical Analysis**
+
 ANOVA tests are conducted to examine statistical differences between tree segments across different clusters or generations. This helps in determining which features contribute most to the variation in the dataset.
 
 - Library: _scipy_
 - Code: _anova_analysis.py_
 
-6. Correlation Analysis
-Correlation analysis is used to explore relationships between different morphometric and topological features of the vascular tree. This can provide insights into how different features interact or are associated with each other.
+6.** Correlation Analysis**
+
+Correlation analysis explores relationships between different morphometric and topological features of the vascular tree. This can provide insights into how different features interact or are associated with each other.
 
 - Library: _pandas, seaborn_
 - Code: _correlation_analysis.py_
 
-7. Model Training and Prediction (Optional)
-A predictive model such as XGBoost or Linear Regression can be trained on the dataset to predict specific parameters or features of the vascular tree. This could be useful for making clinical predictions based on the morphometric and topological data.
+7. **Model Training and Prediction (Optional)**
+
+A predictive model such as XGBoost or Linear Regression can be trained on the dataset to predict specific parameters or features of the vascular tree. This could be useful for making clinical predictions based on morphometric and topological data.
 
 - Libraries: _xgboost, scikit-learn_
 - Code: _model_training.py_
 
-8. Visualization
+8. **Visualization**
 Results from clustering, dimensionality reduction, and statistical tests are visualized using plots such as scatter plots, heatmaps, dendrograms, and box plots. Visualizations help in interpreting the structure and differences within the dataset.
 
 - Libraries: _matplotlib, seaborn_
