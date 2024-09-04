@@ -116,17 +116,17 @@ Results from clustering, dimensionality reduction, and statistical tests are vis
 
 ## 5. Project Setup Instructions
 
-Step 1: Clone the Repository
+**Step 1: Clone the Repository**
 Clone the repository to your local machine:
 
 _git clone https://github.com/[repo]/analiza_nerki.git_
 
-Step 2: Set Up the Environment
+**Step 2: Set Up the Environment**
 Run Anaconda and import the environment:
 
 _conda env create -f conda_env.yaml_
 
-Step 3: Run the Project
+**Step 3: Run the Project**
 Open the project in your preferred IDE (DataSpell or PyCharm):
 
 - In Jupyter Notebook, open the file example.ipynb and run the cells sequentially to perform a full data analysis.
@@ -134,5 +134,5 @@ Open the project in your preferred IDE (DataSpell or PyCharm):
 
 _python src/main.py_
 
-Step 4: View the Results
+**Step 4: View the Results**
 Visualizations are generated in the form of plots and are displayed directly in the notebook or saved to the output folder.
