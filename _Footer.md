@@ -1,7 +1,1 @@
-graph TD;
-    A[Data Loading] --> B[Data Preprocessing]
-    B --> C[Clustering Analysis: K-means, GMM, Hierarchical]
-    C --> D[PCA - Dimensionality Reduction]
-    D --> E[ANOVA - Statistical Analysis]
-    E --> F[Dependency Analysis within Preparations]
-    F --> G[Results Visualization]
+![image](https://github.com/user-attachments/assets/8427b39b-2cbe-48ba-812d-d34c6c221201)
