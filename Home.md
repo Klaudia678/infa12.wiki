@@ -94,22 +94,22 @@ Results from clustering, dimensionality reduction, and statistical tests are vis
 ## 4. Implementation Description
 ### Key Components:
 
-Data Loading:
+**Data Loading:**
 
 - The data in pickle format is loaded into a Pandas DataFrame.
 - Code: data_loader.py
 
-Data Preprocessing:
+**Data Preprocessing:**
 
 - Data is standardized, and its quality is checked (missing values, outliers).
 - Code: data_preprocessing.py
 
-Analysis:
+**Analysis:**
 
 - The analysis involves the use of clustering algorithms, dimensionality reduction (PCA), and variance analysis (ANOVA).
 - Code: clustering.py, pca_analysis.py, anova_analysis.py
 
-Visualization:
+**Visualization:**
 
 - Results are presented using various plots, including scatter plots, box plots, heatmaps, and dendrograms.
 - Code: visualization.py
