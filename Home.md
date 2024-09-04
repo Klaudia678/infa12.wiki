@@ -27,7 +27,7 @@ The renal vascular tree is a branching structure whose morphology and topology a
 The project focuses on the analysis of parameters such as:
 
 - **Number of branches:** Total number of branches in the vascular network.
-- A**verage segment length: ** The average length of individual blood vessel segments.
+- **Average segment length: ** The average length of individual blood vessel segments.
 - **Total vessel length: ** Sum of the lengths of all vessel segments in a sample.
 - **Vessel volume (3D):** The volume of blood vessels in 3D space.
 - **Vascular network projection area:** The area occupied by the vascular network in a 2D plane.
