@@ -140,11 +140,3 @@ Visualizations are generated in the form of plots and are displayed directly in 
 
 # 6. Algorithm Flowchart
 Below is the flowchart describing the main steps of the algorithm:
-
-graph TD;
-    A[Wczytanie danych] --> B[Przygotowanie danych]
-    B --> C[Analiza klastrów: K-means, GMM, Hierarchical]
-    C --> D[PCA - Redukcja wymiarów]
-    D --> E[Analiza statystyczna ANOVA]
-    E --> F[Analiza zależności wewnątrz preparatów]
-    F --> G[Wizualizacja wyników]
