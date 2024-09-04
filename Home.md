@@ -1,4 +1,4 @@
-# Home Page: Project Documentation
+#Project Documentation
 Welcome to the project documentation: Morphometric and Topological Analysis of Renal Vascular Tree. This project utilizes micro-CT scan data of corrosion casts to analyze the morphometry and topology of the renal vascular tree segments.
 
 ## 1. Functional Requirements
@@ -102,7 +102,7 @@ _git clone https://github.com/[repo]/analiza_nerki.git_
 Step 2: Set Up the Environment
 Run Anaconda and import the environment:
 
-conda env create -f conda_env.yaml
+_conda env create -f conda_env.yaml_
 
 Step 3: Run the Project
 Open the project in your preferred IDE (DataSpell or PyCharm):
@@ -110,7 +110,7 @@ Open the project in your preferred IDE (DataSpell or PyCharm):
 - In Jupyter Notebook, open the file example.ipynb and run the cells sequentially to perform a full data analysis.
 - Alternatively, you can run the scripts from the terminal:
 
-python src/main.py
+_python src/main.py_
 
 Step 4: View the Results
 Visualizations are generated in the form of plots and are displayed directly in the notebook or saved to the output folder.
